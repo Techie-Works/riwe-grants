@@ -71,6 +71,173 @@ window.GRANTS = [
     "checked": "2026-12-29"
   },
   {
+    "id": "erasmus-small-scale-adult-youth",
+    "code": "KA210",
+    "title": "Small-scale Partnerships in adult education or youth",
+    "funder": "Erasmus+ national agency",
+    "tier": "B",
+    "themes": [
+      "Refugee women",
+      "Women's leadership"
+    ],
+    "route": "Lead or partner",
+    "timing": "fixed",
+    "deadlines": [
+      "2027-03-09"
+    ],
+    "note": "Closes 12:00 Brussels time. Some national agencies may add a round on 5 October 2027. Confirm dates with the Bulgarian agency.",
+    "amount": "€30,000 or €60,000 lump sum",
+    "about": "Smaller, simpler projects designed for grassroots organisations and newcomers to Erasmus+.",
+    "who": "Organisations in EU or associated countries, with at least two organisations from two countries. Check any registration-age rule with the national agency.",
+    "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/small-scale-partnerships",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "america-for-bulgaria",
+    "code": "",
+    "title": "Project funding, including democratic resilience",
+    "funder": "America for Bulgaria Foundation",
+    "tier": "B",
+    "themes": [
+      "Research & advocacy",
+      "Women's leadership"
+    ],
+    "route": "Lead",
+    "timing": "rolling",
+    "deadlines": [],
+    "note": "Requests are considered all year. Start with a short inquiry.",
+    "amount": "Amount not confirmed",
+    "about": "Supports projects in Bulgaria under priorities that include democratic resilience and collaboration between business and civil society.",
+    "who": "Mostly non-profit organisations. Check the current priorities.",
+    "url": "https://us4bg.org/requests-for-proposals/",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "un-slavery-fund",
+    "code": "",
+    "title": "Grants for direct help to survivors of modern slavery",
+    "funder": "UN Voluntary Trust Fund on Contemporary Forms of Slavery",
+    "tier": "C",
+    "themes": [
+      "Anti-trafficking",
+      "Gender-based violence"
+    ],
+    "route": "Lead",
+    "timing": "fixed",
+    "deadlines": [
+      "2027-03-01"
+    ],
+    "note": "Opens 15 January 2027",
+    "amount": "$15,000–35,000 for one year",
+    "about": "Funds organisations giving direct assistance to victims of slavery, including trafficking.",
+    "who": "Non-governmental organisations helping survivors directly. Listings mention at least two years of operation; confirm with the fund.",
+    "url": "https://www.ohchr.org/en/about-us/funding-and-budget/trust-funds/united-nations-voluntary-trust-fund-contemporary-forms-slavery/how-apply-grant",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "european-solidarity-corps-projects",
+    "code": "",
+    "title": "Solidarity Projects",
+    "funder": "European Solidarity Corps",
+    "tier": "C",
+    "themes": [
+      "Refugee women",
+      "Women's leadership"
+    ],
+    "route": "Lead",
+    "timing": "fixed",
+    "deadlines": [
+      "2027-02-18"
+    ],
+    "note": "An optional round may follow on 5 October 2027. Confirm with the national agency.",
+    "amount": "Amount not confirmed",
+    "about": "Local projects planned and run by young people to benefit their community.",
+    "who": "Groups of at least five people aged 18–30. Check how an organisation can apply for them.",
+    "url": "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "european-youth-foundation-pilot",
+    "code": "",
+    "title": "Pilot activities",
+    "funder": "European Youth Foundation, Council of Europe",
+    "tier": "C",
+    "themes": [
+      "Refugee women",
+      "Women's leadership"
+    ],
+    "route": "Lead",
+    "timing": "unconfirmed",
+    "deadlines": [],
+    "note": "2027 dates not confirmed",
+    "amount": "Up to €15,000 in past rounds",
+    "about": "Local activities by youth organisations that respond to young people's needs.",
+    "who": "Local and national youth organisations in Council of Europe countries. Check the current rules.",
+    "url": "https://www.coe.int/en/web/european-youth-foundation",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "ERASMUS-SPORT-2027-SSCP",
+    "code": "ERASMUS-SPORT-2027-SSCP",
+    "title": "Small-scale Partnerships in sport",
+    "funder": "European Commission",
+    "tier": "C",
+    "themes": [
+      "Refugee women"
+    ],
+    "route": "Lead or partner",
+    "timing": "fixed",
+    "deadlines": [
+      "2027-03-09"
+    ],
+    "note": "Closes 17:00 Brussels time",
+    "amount": "€30,000 or €60,000 lump sum",
+    "about": "Smaller partnerships that use sport to reach people, with inclusion and diversity among the priorities.",
+    "who": "Organisations in EU or associated countries, with at least two organisations from two countries. The project must be about sport.",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SSCP",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "riza-cycle-3",
+    "code": "",
+    "title": "RIZA grants for migrant and refugee women's groups, cycle 3",
+    "funder": "European Network of Migrant Women",
+    "tier": "D",
+    "themes": [
+      "Refugee women",
+      "Women's leadership",
+      "Research & advocacy"
+    ],
+    "route": "Lead",
+    "timing": "unconfirmed",
+    "deadlines": [],
+    "note": "Expected around September 2027 for Central and Eastern Europe. Not yet announced.",
+    "amount": "€17,778, €32,778 or €60,000 in earlier rounds",
+    "about": "Grants and training for small grassroots organisations. Groups led by migrant and refugee women are prioritised.",
+    "who": "Earlier rounds: non-profits in EU countries with at least one year of demonstrated activity and an annual budget under €300,000.",
+    "url": "https://www.migrantwomennetwork.org/riza/",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "cerv-daphne-2027",
+    "code": "",
+    "title": "Daphne 2027: preventing gender-based violence",
+    "funder": "European Commission",
+    "tier": "D",
+    "themes": [
+      "Gender-based violence"
+    ],
+    "route": "Partner",
+    "timing": "unconfirmed",
+    "deadlines": [],
+    "note": "2027 dates not announced. The 2026 round closed in November.",
+    "amount": "Amount not announced",
+    "about": "EU funding to prevent and combat gender-based violence and violence against children.",
+    "who": "Rules for 2027 are not published. Watch the EU funding portal.",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals?frameworkProgramme=43251589",
+    "checked": "2026-12-29"
+  },
+  {
     "id": "google-for-nonprofits-4",
     "code": "",
     "title": "Google Ad Grants",
